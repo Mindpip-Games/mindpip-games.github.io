@@ -1,0 +1,94 @@
+/* Stile del sito. Il carattere è lo stesso dell'app; colori e forme riprendono la schermata iniziale. */
+@font-face{font-family:"Baloo 2";font-weight:600;font-display:swap;src:url(font/baloo-2-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+100-130,U+132-151,U+154-17F,U+1E00-1EFF}
+@font-face{font-family:"Baloo 2";font-weight:600;font-display:swap;src:url(font/baloo-2-latin-600-normal.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(font/baloo-2-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+100-130,U+132-151,U+154-17F,U+1E00-1EFF}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(font/baloo-2-latin-800-normal.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC,U+2122}
+:root{--ink:#2c2546;--prato:#8fd05f;--crema:#fff8e6;--sole:#ffc928;--strada:#5b5f77}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--ink);font:600 18px/1.5 "Baloo 2",ui-rounded,"Trebuchet MS",sans-serif}
+:lang(zh){font-family:"Baloo 2","Yuanti SC","PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:4px solid #1d6fff;outline-offset:3px;border-radius:8px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:800;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,46px)}
+.largo{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:clamp(52px,8vw,92px) 0}
+section h2{margin-bottom:clamp(22px,3.5vw,38px)}
+
+/* Lingue */
+.lingue{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0;list-style:none}
+.lingue a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 9px;border-radius:22px;font-weight:800;text-decoration:none}
+.lingue a:hover{background:#ffffff80}
+.lingue [aria-current]{background:#fff}
+
+/* Apertura: cielo, colline, strada */
+.cielo{position:relative;overflow:hidden;background:linear-gradient(#58bdf0,#d9f3ff 78%)}
+.cielo nav{padding-top:16px;display:flex;justify-content:flex-end;position:relative;z-index:2}
+.apre{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding:14px 0 0}
+.apre>div:first-child{padding-bottom:170px}
+.apre .marchio,.marchio{max-width:none;font-size:clamp(62px,10.5vw,124px);line-height:1;font-weight:800;color:#fff;letter-spacing:-.01em;margin-left:-3px;-webkit-text-stroke:.13em var(--ink);paint-order:stroke fill;filter:drop-shadow(0 6px 0 #2c254640)}
+.apre h1{font-size:clamp(29px,3.9vw,46px);margin:20px 0 12px}
+.apre p:not(.marchio){max-width:31em;font-size:clamp(18px,1.7vw,21px)}
+.presto{display:inline-block;margin-top:20px;padding:8px 20px;border-radius:28px;background:var(--sole);font-weight:800}
+.telefono{border:9px solid var(--ink);border-radius:42px;overflow:hidden;background:var(--ink)}
+.telefono img{width:100%;border-radius:32px}
+.apre .telefono{width:min(300px,100%);justify-self:center;margin-bottom:-90px}
+.colline{position:absolute;inset:auto 0 0;height:250px;width:100%}
+.auto{position:absolute;z-index:1;bottom:16px;left:max(20px,50% - 540px);width:170px}
+
+.prato{background:var(--prato)}
+.giochi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.giochi li{background:#fff;border-radius:26px;overflow:hidden;border:3px solid #fff}
+.giochi img{width:100%;border-radius:22px 22px 0 0}
+.giochi div{padding:10px 14px 14px}
+.giochi h3{font-size:21px;hyphens:auto}
+.giochi p{font-size:16px;line-height:1.3;margin-top:3px}
+
+.passi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,5vw,64px);margin:0;padding:0;list-style:none}
+.passi li{display:flex;flex-direction:column;align-items:center;gap:18px}
+.passi .telefono{width:min(270px,100%)}
+.passi p{max-width:17em;text-align:center;font-size:20px;line-height:1.35;text-wrap:balance}
+
+.genitori{background:var(--ink);color:#fff}
+.genitori dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px;margin:0}
+.genitori dt{font-size:25px;font-weight:800;line-height:1.2;color:var(--sole)}
+.genitori dd{margin:6px 0 0;max-width:32em}
+.genitori p{margin-top:38px}
+
+.aiuto .largo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px 64px}
+.posta{display:inline-block;margin-top:8px;font-size:clamp(20px,2.3vw,25px);font-weight:800;overflow-wrap:anywhere}
+.aiuto h3{font-size:22px;margin-bottom:4px}
+.aiuto h3~h3{margin-top:26px}
+
+footer{background:var(--strada);color:#fff;padding:0 0 34px}
+footer::before{content:"";display:block;height:5px;margin-bottom:30px;background:repeating-linear-gradient(90deg,#ffd84f 0 34px,#0000 34px 60px);transform:translateY(16px)}
+footer .largo{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;align-items:center}
+footer .lingue{gap:0 6px;margin-left:-9px}
+footer .lingue a:hover{background:#ffffff26}
+footer .lingue [aria-current]{background:none;text-decoration:underline}
+
+/* Informativa */
+.barra{background:linear-gradient(#58bdf0,#a5dbf8)}
+.barra .largo{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px 0}
+.casa{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:800;text-decoration:none}
+.casa img{border-radius:12px}
+.testo{max-width:700px;padding:clamp(36px,6vw,64px) 0 80px}
+.testo h1{font-size:clamp(34px,6vw,52px)}
+.testo h2{font-size:25px;margin:32px 0 6px}
+.testo p{overflow-wrap:anywhere}
+
+@media(max-width:1000px){.giochi{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:760px){
+ .giochi h3{font-size:18px}.giochi p{font-size:15px}
+ .cielo nav{justify-content:center}.lingue{gap:0}
+ .apre{grid-template-columns:1fr;gap:26px;text-align:center}
+ .apre>div:first-child{padding:0}.apre p:not(.marchio){margin-inline:auto}.apre .marchio{margin:0;font-size:clamp(62px,21vw,100px)}.apre .presto{margin-top:16px}
+ .apre .telefono{width:min(250px,70%);margin-bottom:-120px}
+ .auto{display:none}
+ .passi{grid-template-columns:1fr;gap:44px}
+ .genitori dl,.aiuto .largo{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
