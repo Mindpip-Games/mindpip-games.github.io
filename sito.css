@@ -40,11 +40,11 @@ section h2{margin-bottom:clamp(22px,3.5vw,38px)}
 .auto{position:absolute;z-index:1;bottom:16px;left:max(20px,50% - 540px);width:170px}
 
 .prato{background:var(--prato)}
-.giochi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.giochi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
 .giochi li{background:#fff;border-radius:26px;overflow:hidden;border:3px solid #fff}
 .giochi img{width:100%;border-radius:22px 22px 0 0}
 .giochi div{padding:10px 14px 14px}
-.giochi h3{font-size:21px;hyphens:auto}
+.giochi h3{font-size:21px}
 .giochi p{font-size:16px;line-height:1.3;margin-top:3px}
 
 .passi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,5vw,64px);margin:0;padding:0;list-style:none}
@@ -82,7 +82,7 @@ footer .lingue [aria-current]{background:none;text-decoration:underline}
 
 @media(max-width:1000px){.giochi{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(max-width:760px){
- .giochi h3{font-size:18px}.giochi p{font-size:15px}
+ .giochi h3{font-size:17px}.giochi div{padding-inline:12px 8px}.giochi p{font-size:15px}
  .cielo nav{justify-content:center}.lingue{gap:0}
  .apre{grid-template-columns:1fr;gap:26px;text-align:center}
  .apre>div:first-child{padding:0}.apre p:not(.marchio){margin-inline:auto}.apre .marchio{margin:0;font-size:clamp(62px,21vw,100px)}.apre .presto{margin-top:16px}
